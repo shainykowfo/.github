@@ -1,0 +1,14 @@
+name: Idea
+description: Something you are missing
+labels: [enhancement]
+body:
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: What are you trying to do, and where do you get stuck today?
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
